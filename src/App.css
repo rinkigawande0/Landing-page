@@ -1,0 +1,13 @@
+/* Hide horizontal scrollbar completely */
+body, html {
+  overflow-x: hidden;  /* disables horizontal scroll entirely */
+}
+
+/* Optional: hide vertical scrollbar but still scroll vertically */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
